@@ -14,9 +14,9 @@ export default async function ButceLayout({ children }: { children: React.ReactN
   return (
     <div className="min-h-screen bg-[#f4f6f9]">
       <header className="border-b border-slate-200 bg-white px-4 py-4 sm:px-6">
-        <h1 className="text-xl font-semibold text-slate-900">Bütçe GT modülü</h1>
+        <h1 className="text-xl font-semibold text-slate-900">Bereket Grup 2027 Bütçe Modülü</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Bereket Sigorta / Emeklilik — prim hedefi, teknik oranlar, gelir tablosu projeksiyonu.
+          Excel bütçe motoru — prim hedefi, genel varsayımlar, gider bütçesi, GT, bilanço, nakit akış ve senaryolar.
           Gizli panel.
         </p>
       </header>

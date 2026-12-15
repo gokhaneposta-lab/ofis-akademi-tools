@@ -40,6 +40,7 @@
     "exam:test": "npx --yes tsx --test lib/exam/selectQuestions.test.ts"
   },
   "dependencies": {
+    "@ironcalc/nodejs": "^0.9.1",
     "@neondatabase/serverless": "^1.1.0",
     "@vercel/analytics": "^2.0.1",
     "@vercel/blob": "^2.4.0",

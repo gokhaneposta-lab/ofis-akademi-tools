@@ -5,17 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
 
 const LINKS = [
-  { href: "/butce/veri-yukle", label: "Veri yükleme" },
-  { href: "/butce/prim-hedefi", label: "Prim hedefi" },
-  { href: "/butce/aylik-dagilim", label: "Aylık dağılım" },
-  { href: "/butce/kpk-kapanis", label: "KPK kapanış" },
-  { href: "/butce/oranlar", label: "Teknik oranlar" },
-  { href: "/butce/backtest", label: "Backtest" },
-  { href: "/butce/gelir-tablosu", label: "Gelir tablosu" },
-  { href: "/butce/v2", label: "Bütçe V2" },
-  { href: "/butce/v3", label: "Bütçe V3" },
-  { href: "/butce/bilanco", label: "Bilanço" },
-  { href: "/butce/export", label: "Excel export" },
+  { href: "/butce/excel", label: "Excel Bütçe 2027" },
 ];
 
 export default function ButceNav({ username }: { username?: string }) {

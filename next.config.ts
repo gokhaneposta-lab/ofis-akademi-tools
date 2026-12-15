@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  /** Native (napi) formül motoru; bundler'a girmemeli, platform paketi runtime'da çözülür. */
+  serverExternalPackages: ["@ironcalc/nodejs"],
   /** TSB hub önbellek kullanır; büyük tidy dosyaları lambda bundle'a girmesin. */
   outputFileTracingExcludes: {
     "*": ["./public/data/tsb/gelir-tidy/**", "./public/data/tsb/prim-tidy.json"],

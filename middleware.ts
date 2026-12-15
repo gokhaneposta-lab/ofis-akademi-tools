@@ -14,6 +14,7 @@ const NEWSLETTER_API_PREFIX = "/api/newsletter-admin";
 function isProtectedPath(pathname: string): boolean {
   return (
     pathname.startsWith(BUTCE_PREFIX) ||
+    pathname.startsWith("/api/butce") ||
     pathname.startsWith(NEWSLETTER_ADMIN_PREFIX) ||
     pathname.startsWith(NEWSLETTER_API_PREFIX)
   );
@@ -34,7 +35,8 @@ export function middleware(request: NextRequest) {
 
   if (
     pathname === `${BUTCE_PREFIX}/login` ||
-    pathname.startsWith("/api/butce/auth")
+    pathname.startsWith("/api/butce/auth") ||
+    pathname === "/api/butce/upload/blob"
   ) {
     return NextResponse.next();
   }
